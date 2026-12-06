@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Chuck Risko: ingeniero de software, team lead y MC. Trayectoria, proyectos, cómo construyo con IA, y lo que me mueve: rap, graffiti, videojuegos, airsoft, naturaleza y Pusky.">
+<meta name="theme-color" content="#12100e">
+<meta property="og:title" content="Chuck Risko">
+<meta property="og:description" content="Un mixtape personal. Lado A: lo que hago. Lado B: lo que me mueve.">
+<meta property="og:type" content="website">
+<title>Chuck Risko</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 44'%3E%3Crect width='64' height='44' rx='6' fill='%2312100e'/%3E%3Crect x='5' y='5' width='54' height='24' rx='3' fill='%23ff4d1c'/%3E%3Ccircle cx='21' cy='17' r='5' fill='%2312100e'/%3E%3Ccircle cx='43' cy='17' r='5' fill='%2312100e'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@700&family=Black+Ops+One&family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Caveat:wght@600;700&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,700&family=JetBrains+Mono:wght@400;600&family=Sedgwick+Ave+Display&family=Special+Elite&family=VT323&display=swap">
+<link rel="stylesheet" href="styles.css?v=30">
+<script src="contenido.js?v=30" defer></script>
+<script src="sitio.js?v=30" defer></script>
+<!-- Estadísticas con GoatCounter: sin cookies ni datos personales. No cuenta en localhost.
+     El panel está en https://chuckrisko.goatcounter.com (cambia "chuckrisko" si tu código es otro). -->
+<script data-goatcounter="https://chuckrisko.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<a class="skip" href="#principal">Ir al contenido</a>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#inicio" aria-label="chuckrisko.com, inicio"><span class="dot" aria-hidden="true"></span>chuckrisko<span class="tld">.com</span></a>
+    <nav aria-label="Navegación principal">
+      <a href="#sobre-mi"><span>01</span>Sobre mí</a>
+      <a href="#trayectoria"><span>02</span>Trayectoria</a>
+      <a href="#con-ia"><span>03</span>Con IA</a>
+      <a href="#proyectos"><span>04</span>Proyectos</a>
+      <a href="#lado-b"><span>B</span>Lado B</a>
+      <a href="#contacto"><span>→</span>Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main id="principal">
+
+  <!-- PORTADA -->
+  <section class="hero" id="inicio" aria-labelledby="nombre">
+    <div class="wrap hero-layout">
+      <div class="hero-copy">
+        <p class="eyebrow">Hola, soy</p>
+        <h1 id="nombre">Chuck<br><span class="risko">Risko<i>.</i></span></h1>
+        <p class="intro" id="intro"></p>
+        <div class="actions">
+          <a class="button primary" href="#trayectoria">Lado A <small>lo que hago</small></a>
+          <a class="button" href="#lado-b">Lado B <small>lo que me mueve</small></a>
+        </div>
+      </div>
+
+      <div class="deck" id="hero-visual">
+        <figure class="jcard" aria-hidden="true">
+          <div class="jcard-spine"><span>CHUCK RISKO</span><span>vol. 1</span></div>
+          <div class="jcard-front">
+            <div class="jcard-art" id="jcard-art"></div>
+            <figcaption class="jcard-title"><strong>Chuck Risko</strong><span>Lado A · Lado B</span></figcaption>
+          </div>
+        </figure>
+
+        <svg class="tape" viewBox="0 0 320 200" aria-hidden="true">
+          <defs><clipPath id="ventana"><rect x="78" y="70" width="164" height="50" rx="25"/></clipPath></defs>
+          <rect class="shell" x="2" y="2" width="316" height="196" rx="14"/>
+          <rect class="shell-edge" x="8" y="8" width="304" height="184" rx="10"/>
+          <rect class="sticker" x="16" y="14" width="288" height="124" rx="7"/>
+          <path class="stripe" d="M16 21a7 7 0 0 1 7-7h274a7 7 0 0 1 7 7v15H16z"/>
+          <text class="print" x="26" y="29">C-90 · NORMAL</text>
+          <text class="print" x="294" y="29" text-anchor="end">CHUCKRISKO.COM</text>
+          <text class="side" x="26" y="66">A</text>
+          <text class="hand" x="56" y="60">Chuck Risko · mixtape vol. 1</text>
+          <path class="rule" d="M56 66H292M26 132H292"/>
+          <rect class="window" x="78" y="70" width="164" height="50" rx="25"/>
+          <g clip-path="url(#ventana)">
+            <circle class="pack pack-l" cx="118" cy="95" r="31"/>
+            <circle class="pack pack-r" cx="202" cy="95" r="21"/>
+            <rect class="glass" x="78" y="70" width="164" height="16" opacity=".06"/>
+          </g>
+          <g class="hub hub-l"><circle cx="118" cy="95" r="11"/><circle class="hole" cx="118" cy="95" r="6.5"/>
+            <path class="teeth" d="M118 88.5v3M118 98.5v3M112.4 91.7l2.6 1.5M121 96.8l2.6 1.5M112.4 98.3l2.6-1.5M121 93.2l2.6-1.5"/></g>
+          <g class="hub hub-r"><circle cx="202" cy="95" r="11"/><circle class="hole" cx="202" cy="95" r="6.5"/>
+            <path class="teeth" d="M202 88.5v3M202 98.5v3M196.4 91.7l2.6 1.5M205 96.8l2.6 1.5M196.4 98.3l2.6-1.5M205 93.2l2.6-1.5"/></g>
+          <rect class="window-frame" x="78" y="70" width="164" height="50" rx="25"/>
+          <text class="print dim" x="160" y="129" text-anchor="middle">◀ LADO A · LO QUE HAGO ▶</text>
+          <path class="bottom" d="M70 198 84 152h152l14 46"/>
+          <circle class="hole" cx="108" cy="180" r="5.5"/><circle class="hole" cx="212" cy="180" r="5.5"/>
+          <rect class="hole" x="146" y="172" width="8" height="10" rx="1.5"/><rect class="hole" x="166" y="172" width="8" height="10" rx="1.5"/>
+          <circle class="screw" cx="14" cy="186" r="3.5"/><circle class="screw" cx="306" cy="186" r="3.5"/><circle class="screw" cx="160" cy="192" r="3"/>
+        </svg>
+
+        <div class="controls" role="group" aria-label="Controles del casete">
+          <button type="button" data-accion="rew" aria-label="Rebobinar">◀◀</button>
+          <button type="button" data-accion="play" class="play" aria-label="Pausar">❚❚</button>
+          <button type="button" data-accion="stop" aria-label="Detener">■</button>
+          <button type="button" data-accion="ff" aria-label="Adelantar">▶▶</button>
+          <span class="counter" aria-hidden="true"><span id="contador">000</span></span>
+          <span class="track-name" id="cancion-nombre">Dale play</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="now wrap" id="ahora" hidden>
+      <p class="now-title"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Ahora mismo</p>
+      <dl id="lista-ahora"></dl>
+    </div>
+
+    <div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker"></div></div>
+  </section>
+
+  <!-- 01 SOBRE MÍ -->
+  <section class="section wrap split" id="sobre-mi" aria-labelledby="t-sobre">
+    <header class="sec-head"><span class="track">01</span><h2 id="t-sobre">Sobre mí<i>.</i></h2>
+      <figure class="polaroid" id="foto-bio" hidden></figure>
+    </header>
+    <div>
+      <div class="copy" id="bio"></div>
+      <aside class="remix" aria-labelledby="t-nombre">
+        <h3 id="t-nombre">¿Por qué <em>chuckrisko</em>?</h3>
+        <ol class="chain" id="cadena-nombre"></ol>
+        <p class="remix-note" id="nota-nombre"></p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- LADO A -->
+  <div class="side-band"><div class="wrap"><span>Lado A</span><span>Lo que hago</span><span aria-hidden="true">● ● ●</span></div></div>
+
+  <div class="light">
+    <section class="section wrap split" id="trayectoria" aria-labelledby="t-tray">
+      <header class="sec-head"><span class="track">02</span><h2 id="t-tray">Trayectoria<i>.</i></h2>
+        <p class="sec-note">Diez años de back end, de fondos de inversión a pedidos de retail. Los clientes de consultoría aparecen por giro, no por nombre.</p></header>
+      <div><ol class="timeline" id="experiencia" hidden></ol><p class="empty" id="experiencia-vacia">Próximamente compartiré aquí mi experiencia profesional.</p>
+        <div class="formacion" id="formacion" hidden><h3>Formación y certificaciones</h3><ul class="cred-list" id="lista-formacion"></ul><p class="idiomas" id="idiomas"></p></div></div>
+    </section>
+    <section class="section wrap split" id="skills" aria-labelledby="t-skills">
+      <header class="sec-head"><span class="track">02.5</span><h2 id="t-skills">Skills y<br>herramientas<i>.</i></h2></header>
+      <div><div class="skill-grid" id="lista-skills"></div><p class="empty" id="skills-vacias">Próximamente compartiré las habilidades y herramientas que uso en mi trabajo.</p></div>
+    </section>
+    <section class="section wrap ia" id="con-ia" aria-labelledby="t-ia" hidden>
+      <header class="sec-head"><span class="track">03</span><h2 id="t-ia">Cómo construyo<br>con IA<i>.</i></h2></header>
+      <p class="ia-intro" id="ia-intro"></p>
+      <dl class="ia-cifras" id="ia-cifras"></dl>
+      <ol class="ia-practicas" id="ia-practicas"></ol>
+      <p class="ia-fuente">Cifras tomadas del historial de git de cada repositorio (commits con coautoría de Claude).</p>
+    </section>
+  </div>
+
+  <section class="section wrap" id="proyectos" aria-labelledby="t-proy">
+    <header class="sec-head"><span class="track">04</span><h2 id="t-proy">Proyectos<i>.</i></h2>
+      <p class="sec-note dark">Lo que construyo por mi cuenta. Uno se juega, otro se instala y otro va en obra negra.</p></header>
+    <div class="projects" id="lista-proyectos"></div>
+    <p class="empty" id="proyectos-vacios">Próximamente compartiré una selección de mis proyectos.</p>
+  </section>
+
+  <!-- LADO B -->
+  <section class="side-b" id="lado-b" aria-labelledby="t-ladob">
+    <div class="side-band flip"><div class="wrap"><span>Lado B</span><span>Lo que me mueve</span><span aria-hidden="true">● ● ●</span></div></div>
+    <div class="section wrap b-intro">
+      <div>
+        <header class="sec-head"><span class="track">B</span><h2 id="t-ladob">Fuera del<br>trabajo<i>.</i></h2></header>
+        <p class="lede">Seis pistas: lo que creo, a lo que juego y donde desconecto. No cabe en un CV, pero explica bastante de cómo trabajo.</p>
+      </div>
+      <nav class="tracklist" aria-label="Pistas del Lado B"><p class="tracklist-t">Lado B · lista de pistas</p><ol id="tracklist"></ol></nav>
+    </div>
+    <div id="pistas-b"></div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="contact" id="contacto" aria-labelledby="t-contacto">
+    <svg class="reel-deco" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" fill="#2a1d15"/>
+      <circle cx="50" cy="50" r="49" fill="none" stroke="#12100e" stroke-width="1" stroke-dasharray="1 3"/>
+      <circle cx="50" cy="50" r="18" fill="#f4ede1"/><circle cx="50" cy="50" r="10" fill="#12100e"/>
+      <path d="M50 40v5M50 55v5M41.3 45l4.3 2.5M54.3 52.5l4.4 2.5M41.3 55l4.3-2.5M54.3 47.5l4.4-2.5" stroke="#f4ede1" stroke-width="2.6"/></svg>
+    <div class="wrap">
+      <p class="eyebrow">Pista final</p>
+      <h2 id="t-contacto">Hablemos<i>.</i></h2>
+      <p class="contact-copy" id="contacto-texto"></p>
+      <div class="contact-links" id="contacto-enlaces"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-bar">
+    <a class="brand" href="#inicio"><span class="dot" aria-hidden="true"></span>chuckrisko<span class="tld">.com</span></a>
+    <p>Carlos de nombre · Chuck de cariño · Risko de escenario · <span id="anio"></span></p>
+    <a href="#inicio">Volver arriba ↑</a>
+    <p class="footer-nota">Cuento visitas con GoatCounter, sin cookies ni datos personales.</p>
+  </div>
+</footer>
+</body>
+</html>
