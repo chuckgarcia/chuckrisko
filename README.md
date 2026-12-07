@@ -44,6 +44,17 @@ Si cambias `styles.css`, `contenido.js` o `sitio.js`, sube el `?v=` en `index.ht
 
 Sube `index.html`, `styles.css`, `contenido.js`, `sitio.js` y `assets/` a la raíz de tu hosting estático y vincula el dominio.
 
+## Vista previa al compartir
+
+- WhatsApp, LinkedIn, X y otras apps muestran `assets/og-chuckrisko.jpg` (1200×630) con el título y la descripción de las etiquetas `og:` de `index.html`.
+- La imagen se arma con `herramientas/tarjeta-og.html`, que usa `styles.css` y las fotos del collage. Para regenerarla:
+  ```bash
+  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --hide-scrollbars --force-device-scale-factor=1 --window-size=1200,630 --virtual-time-budget=8000 --screenshot=og.png "file://$PWD/herramientas/tarjeta-og.html"
+  sips -s format jpeg -s formatOptions 82 og.png --out assets/og-chuckrisko.jpg && rm og.png
+  ```
+  Luego quítale los metadatos y mantenla por debajo de 300 KB (WhatsApp puede no mostrar imágenes más pesadas).
+- WhatsApp y Facebook guardan la vista previa la primera vez que alguien comparte el enlace. Para que la actualicen, usa el depurador de enlaces de Facebook (developers.facebook.com/tools/debug).
+
 ## Estadísticas (GoatCounter)
 
 - El script está en `index.html` y manda las visitas a `https://chuckrisko.goatcounter.com`. Si tu código de GoatCounter es otro, cambia esa dirección (aparece una sola vez).
