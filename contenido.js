@@ -171,7 +171,7 @@ window.contenido = {
         "Java 21 y Spring Boot, React 19 con Vite y Tailwind, PostgreSQL con PostGIS, todo sobre AWS con Terraform."
       ],
       etiquetas: ["Java 21", "Spring Boot", "React 19", "PostgreSQL · PostGIS", "AWS", "Terraform"] },
-    { titulo: "GitPusky", tipo: "App de escritorio", estado: "v1.0.3 · macOS y Windows", repo: "chuckgarcia/GitPusky",
+    { titulo: "GitPusky", tipo: "App de escritorio", estado: "v1.0.3 · macOS y Windows", repo: "chuckgarcia/GitPusky", arte: "gitpusky",
       descripcion: "Un cliente visual de Git para Mac y Windows: grafo de ramas a colores, staging y commits, diffs lado a lado, y un pug que revisa tus commits. Lleva el nombre de Pusky.",
       puntos: [
         "Pusky guardián busca contraseñas y llaves antes de cada commit, y la vista previa muestra cómo quedará el grafo antes de un merge, rebase o reset.",
@@ -179,7 +179,6 @@ window.contenido = {
         "Modo aprendizaje que explica en español cada comando de Git. Instaladores .dmg y .exe generados con GitHub Actions en cada versión."
       ],
       etiquetas: ["Electron", "Node.js", "Git", "GitHub Actions"],
-      imagen: { ruta: "assets/gitpusky.jpg", alt: "GitPusky mostrando el grafo de ramas de un repositorio de prueba, con ramas a colores, merges y tags" },
       enlaces: [
         { texto: "Sitio", url: "https://chuckgarcia.github.io/GitPusky/" },
         { texto: "Código", url: "https://github.com/chuckgarcia/GitPusky" }

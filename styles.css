@@ -292,9 +292,11 @@ h1 .risko { font-weight: 300; font-style: italic; letter-spacing: -.06em; }
 .project.featured .project-body { padding: clamp(1.5rem, 3vw, 2.6rem); align-self: center; }
 .project.featured h3 { font-size: clamp(2rem, 4vw, 3.2rem); }
 .project.featured .estado { top: auto; bottom: .8rem; }
-.art-git .lane { stroke-dasharray: 400; stroke-dashoffset: 400; animation: lane 2.4s cubic-bezier(.2,.8,.2,1) forwards; }
-.project:hover .art-git image { animation: bob 1.2s ease-in-out infinite; }
-@keyframes lane { to { stroke-dashoffset: 0; } }
+.art-git .pug { filter: drop-shadow(0 6px 12px rgba(0, 0, 0, .55)); transform-box: fill-box; transform-origin: 50% 80%; }
+.art-git .cap { filter: drop-shadow(0 8px 18px rgba(0, 0, 0, .5)); transition: transform .5s cubic-bezier(.2,.8,.2,1); }
+.project:hover .art-git .pug { animation: bob 1.2s ease-in-out infinite; }
+.project:hover .art-git .cap { transform: translateX(-6px); }
+@keyframes bob { 50% { transform: translateY(-4px) rotate(-2deg); } }
 
 /* ---------- Lado B ---------- */
 .side-b { color-scheme: light; background: var(--paper); color: var(--ink); }

@@ -63,20 +63,19 @@ const artesProyecto = {
     <path class="bs-carga" d="M24 132H84" stroke="#4ade80" stroke-width="2"/>
     <text x="24" y="152" class="bs-nota">COMUNIDAD DE AIRSOFT · MÉXICO</text>
     <rect class="bs-cursor" x="290" y="145" width="6" height="9" fill="#4ade80"/></svg>`,
+  // Pusky en grande (las arrugas de su frente son ramas) junto a una captura real
+  // del grafo con un repositorio de prueba. La captura empieza después de Pusky: no se tapan.
   gitpusky: `<svg viewBox="0 0 320 180" class="art-git" preserveAspectRatio="xMidYMid slice">
-    <rect width="320" height="180" fill="#16141f"/>
-    <g fill="none" stroke-width="3" stroke-linecap="round">
-      <path class="lane" d="M40 0v180" stroke="#8a8fd6"/>
-      <path class="lane" d="M40 40c0 18 32 14 32 32v60c0 18-32 14-32 32" stroke="#6fb39a"/>
-      <path class="lane" d="M72 82c0 16 32 12 32 28v20c0 14-32 10-32 24" stroke="#ff4d1c"/>
+    <defs>
+      <radialGradient id="gp-fondo" cx="18%" cy="45%" r="85%"><stop offset="0" stop-color="#2a3140"/><stop offset=".55" stop-color="#1b1e24"/><stop offset="1" stop-color="#15171c"/></radialGradient>
+      <clipPath id="gp-cap"><rect x="150" y="23" width="230" height="132" rx="6"/></clipPath>
+    </defs>
+    <rect width="320" height="180" fill="url(#gp-fondo)"/>
+    <g class="cap">
+      <image href="assets/gitpusky-grafo.jpg" x="150" y="23" width="230" height="132" preserveAspectRatio="xMinYMin slice" clip-path="url(#gp-cap)"/>
+      <rect x="150.5" y="23.5" width="229" height="131" rx="6" fill="none" stroke="#434b58"/>
     </g>
-    <g stroke="#16141f" stroke-width="3">
-      <circle cx="40" cy="22" r="7" fill="#8a8fd6"/><circle cx="40" cy="96" r="7" fill="#8a8fd6"/><circle cx="40" cy="158" r="7" fill="#8a8fd6"/>
-      <circle cx="72" cy="70" r="7" fill="#6fb39a"/><circle cx="72" cy="128" r="7" fill="#6fb39a"/>
-      <circle cx="104" cy="112" r="7" fill="#ff4d1c"/>
-    </g>
-    <g class="msg" fill="#f4ede1"><rect x="128" y="18" width="70" height="7" rx="3.5" opacity=".5"/><rect x="128" y="92" width="96" height="7" rx="3.5" opacity=".35"/><rect x="128" y="154" width="58" height="7" rx="3.5" opacity=".35"/></g>
-    <image href="assets/gitpusky-icon.png" x="196" y="40" width="112" height="112"/></svg>`
+    <image class="pug" href="assets/gitpusky-icon.png" x="12" y="25" width="130" height="130"/></svg>`
 };
 
 // Íconos de 16×16 para el inventario (pixel art original, no del juego):
